@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "WumpysServer.aternos.me",
-    "port": 75375,
+    "port": 21371,
     "version": "1.21.1"
   },
   "position": {
